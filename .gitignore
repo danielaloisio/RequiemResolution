@@ -1,0 +1,11 @@
+# Build output
+/build*/
+/dist/
+/bin/
+
+# Runtime log
+*.log
+
+# Editors
+.vs/
+.vscode/
